@@ -1,0 +1,71 @@
+OFFLINE version of Flow Studio 1.0 (bundled Python, numpy, ServitorConnect and ffmpeg).
+
+Flow Studio 1.0 - third-party notices
+=====================================
+
+Flow Studio itself is (c) 2026 Aseem Gupta, all rights reserved (see LICENSE.txt).
+The parts listed here belong to other authors and keep their own terms. They are
+not covered by Aseem Gupta's licence.
+
+1. Fonts (bundled)
+------------------
+  Flow Studio\web\assets\fonts\*.woff2
+    Manrope         Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+    Inter           Copyright The Inter Project Authors (https://github.com/rsms/inter)
+    JetBrains Mono  Copyright The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+  All three are licensed under the SIL Open Font License 1.1. The full licence
+  texts are in Flow Studio\web\assets\fonts\OFL.txt. Downloaded from Google Fonts.
+
+2. The 731.35 Hz files (bundled, unmodified)
+--------------------------------------------
+  Flow Studio\tools\official\  (and the copy in Independent\official\731.35hz\)
+    v1_multiplier_2025-04-22\, v2_solfeggio_2025-04-23\, v3_noise_2025-04-25\
+    (the 731.35 Hz web generators), generate_healing_tone_wav.py and ORIGIN.txt
+  These files belong to their original author, AnthroHeart / Anthro Teacher
+  (Thomas Sweet). They were shared as attachments on the Intention Repeater &
+  Avatar Field Forum, thread 1242, "731.35 Hz: The Most Beneficial Frequency":
+  https://intentionrepeater.boards.net/thread/1242/731-35-most-beneficial-frequency
+  They are included unmodified, for reference only. ORIGIN.txt lists each file's
+  post and SHA-256. They are not covered by Aseem Gupta's licence; all rights
+  remain with their author.
+
+3. The booster text (bundled)
+-----------------------------
+  Flow Studio\tools\sub2field_booster.txt (and Independent\tools\sub2field_booster.txt)
+  The booster text comes from Sub2Field, an openly shared derivative of the
+  Intention Repeater by AnthroHeart (Thomas Sweet), which is published under the
+  GNU General Public License v3 (https://github.com/tsweet77/repeater-max).
+  It is included unmodified and keeps its original terms.
+
+4. Bundled in this OFFLINE version
+----------------------------------
+  Python 3.13.5         Flow Studio\runtime\python\ : the official Windows
+                        embeddable package (64-bit) from https://www.python.org/,
+                        unmodified apart from python313._pth (site-packages
+                        enabled) and one small .pth file that puts the script's
+                        own folder on sys.path. Python Software Foundation
+                        License; the full text is runtime\python\LICENSE.txt.
+  numpy 2.5.4           Flow Studio\runtime\python\Lib\site-packages\numpy :
+                        BSD 3-Clause licence, https://numpy.org/ ; the licence
+                        files (including those of the bundled OpenBLAS and other
+                        libraries) are in numpy-2.5.4.dist-info\licenses\.
+  ServitorConnect 1.5.0 Flow Studio\runtime\python\Lib\site-packages\servitorconnect :
+                        by AnthroHeart (Thomas Sweet), GNU GPL v3,
+                        https://github.com/tsweet77/servitorconnect (from PyPI,
+                        unmodified; licence in servitorconnect-1.5.0.dist-info\licenses\).
+  ffmpeg / ffprobe 9.0.2  Flow Studio\bin\ffmpeg.exe and ffprobe.exe : the
+                        "full_build" release 9.0.2 by gyan.dev,
+                        https://www.gyan.dev/ffmpeg/builds/ , unmodified.
+                        ffmpeg is licensed under the GNU General Public License
+                        v3 in this build. Its licence and build notes are
+                        Flow Studio\bin\ffmpeg-LICENSE.txt and ffmpeg-README.txt.
+                        Corresponding source code: https://ffmpeg.org/download.html
+                        (release 9.0.2) and the source/configuration notes on
+                        https://www.gyan.dev/ffmpeg/builds/ .
+                        Written offer: for at least three years from the date
+                        you received this package, Aseem Gupta will supply the
+                        complete corresponding source code of the bundled ffmpeg
+                        build on request, at no more than the cost of providing
+                        it. Write to Aseemgupta256@gmail.com.
+  The Setup page's install buttons (venv + pip, winget ffmpeg) are not needed
+  in this version; they stay as a fallback.

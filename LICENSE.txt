@@ -1,0 +1,21 @@
+Copyright (c) 2026 Aseem Gupta. All rights reserved.
+
+Flow Studio, the Independent tools written for it, the guides and their texts
+are the work of Aseem Gupta.
+
+What you may do:
+  You may download and use Flow Studio and the Independent tools for your own
+  personal, non-commercial use, on as many of your own computers as you like.
+
+What you may not do without written permission from the author:
+  You may not redistribute, sell or publish Flow Studio, the Independent tools
+  or the guides, and you may not share modified versions of them.
+  To ask for permission, write to Aseemgupta256@gmail.com.
+
+Third-party parts keep their own terms and are not covered by this licence:
+the fonts (SIL Open Font License 1.1), the 731.35 Hz files from the Intention
+Repeater forum, the Sub2Field booster text, and the programs that Setup
+installs (numpy, ServitorConnect, ffmpeg). See THIRD_PARTY_NOTICES.txt.
+
+This software is provided "as is", without warranty of any kind. The effects
+of the methods it supports are unproven.
